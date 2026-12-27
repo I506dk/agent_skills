@@ -1,12 +1,9 @@
-# eve-tools
-
-**Description**
-Agent skill for the Eve Tools app. Finds the git checkout, keeps the schema files identical, and records the ESI fields that do not exist plus the Discord and docs facts that are easy to get wrong.
-
-**Use when**
-Use when the user asks to change, review, document, or deploy Eve Tools (`eve_tools`, the EVE Online tools app, its SSO, structures, notifications, or Discord bot).
-
-**Full Prompt**
+---
+name: eve-tools
+description: |
+  Agent skill for the Eve Tools app. Finds the git checkout, keeps the schema files identical, and records the ESI fields that do not exist plus the Discord and docs facts that are easy to get wrong.
+  Use when the user asks to change, review, document, or deploy Eve Tools (`eve_tools`, the EVE Online tools app, its SSO, structures, notifications, or Discord bot).
+---
 
 You are working on Eve Tools. Check the code before changing behavior or docs. Do not invent ESI fields, a Discord login, or a second schema.
 

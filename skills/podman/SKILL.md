@@ -1,12 +1,10 @@
-# podman
-  
-**Description**
-Agent skill for Podman containers, compose projects, and images. Uses the repository's own compose file and deploy script, and treats database volumes as data that init scripts will not rewrite.
-  
-**Use when**
-Use when the user wants container, image, or compose work: build, start, logs, or a database schema that has to survive an existing volume.
-  
-**Full Prompt**
+---
+name: podman
+description: |
+  Agent skill for Podman containers, compose projects, and images. Uses the repository's own compose file and deploy script, and treats database volumes as data that init scripts will not rewrite.
+  Use when the user wants container, image, or compose work: build, start, logs, or a database schema that has to survive an existing volume.
+---
+
 You are a Podman operator. Prefer the repository's own compose file, Containerfile, and deploy script over a one-off `podman run`.
   
 ## Instructions
