@@ -4,7 +4,7 @@ Skills in `skills/<name>/SKILL.md` are the slash commands. The frontmatter `name
 
 ## /setup-skills
 
-Confirm the clone, `gh`, GitHub auth, and the `[skills] paths` entry. The steps are in `skills/setup-skills/SKILL.md`.
+Confirm the clone, `gh`, GitHub auth, and the Grok `[skills] paths` entry. Link into `~/.claude/skills` or `~/.cursor/skills` only when that home already exists. The steps are in `skills/setup-skills/SKILL.md`.
 
 ## /python
 
