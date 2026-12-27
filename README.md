@@ -12,18 +12,20 @@ Each skill is a directory: `skills/<name>/SKILL.md`. The frontmatter `name` is t
 - `/podman`: Podman, compose, images, and database volumes.
 - `/eve-tools`: Eve Tools checkout, schema, ESI limits, Discord, and docs.
 
-`initialization_prompt.md` finds this clone and adds it to `[skills] paths`. Do not paste skill bodies into a system prompt.
+`initialization_prompt.md` connects this clone to the agent that is installed. Do not paste skill bodies into a system prompt, and do not copy the skill files.
 
 ## Install
 
-Grok discovers a skill from `SKILL.md`. Point `[skills] paths` at this repository. When the clone is under the home directory, use a `~/` path. Do not write a username into the config file.
+Grok is the default. It discovers each `SKILL.md`. Add this repository to `[skills] paths`. The config file is `$GROK_HOME/config.toml` when `GROK_HOME` is set, otherwise `~/.grok/config.toml`. When the clone is under the home directory, use a `~/` path. Do not write a username into the config file.
 
 ```toml
 [skills]
 paths = ["~/path/to/agent_skills"]
 ```
 
-Start a new session after changing the path or pulling. `README.md`, `initialization_prompt.md`, `commands.md`, and `LICENSE` stay at the repository root. They are not skills.
+When `~/.claude` already exists, symlink each `skills/<name>` directory into `~/.claude/skills/<name>`. When `~/.cursor` already exists, do the same under `~/.cursor/skills/`. Do not create those home directories, and do not replace a real directory that is already there. A different model in Grok still uses the Grok path above.
+
+Start a new session after changing the path, adding a link, or pulling. `README.md`, `initialization_prompt.md`, `commands.md`, and `LICENSE` stay at the repository root. They are not skills.
 
 ## Available skills
 
@@ -31,4 +33,4 @@ Start a new session after changing the path or pulling. `README.md`, `initializa
 - `github`: Branches, commits, and pull requests. Stays on the branch the user named.
 - `podman`: Podman, compose, images, and database volumes.
 - `eve-tools`: Eve Tools checkout, schema, ESI limits, Discord, and docs.
-- `setup-skills`: Lists skills and checks that this clone is on the Grok skill path.
+- `setup-skills`: Lists skills and connects this clone to the installed agent.

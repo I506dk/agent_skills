@@ -1,6 +1,6 @@
 {
   "name": "agent_skills",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Collection of agent skills for various languages and tasks. Includes Podman, GitHub, Python, and Eve Tools.",
   "license": "MIT",
   "last_updated": "2026-12-27"
