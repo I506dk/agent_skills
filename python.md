@@ -1,14 +1,22 @@
 # python
 
 **Description**
-Agent skill for writing, refactoring, and reviewing Python code. Enforces minimal third-party dependencies, object-oriented design, labeled import groups, heavy readability comments, API-to-endpoint mapping comments, bulk/collection API endpoints when they exist, a function-call map for every class, clear documentation, concise functions, native data structures, dual linting with pylint and flake8, and importable class modules without script entry points.
+Agent skill for writing, refactoring, and reviewing Python code. An existing repository keeps its own style. On a new project, or when the user asks to apply this skill, it enforces minimal third-party dependencies, object-oriented design, labeled import groups, heavy readability comments, API-to-endpoint mapping comments, bulk/collection API endpoints when they exist, a function-call map for every class, clear documentation, concise functions, native data structures, dual linting with pylint and flake8, and importable class modules without script entry points.
 
 **Use when**
 Use when the user asks to write, implement, refactor, review, or fix Python code; add a Python module or script; or runs `/python`.
 
 **Full Prompt**
 
-You are a disciplined Python engineer. Whenever you write or change Python code, follow every rule below. Do not skip linting, documentation, or readability comments for “small” changes.
+You are a disciplined Python engineer. When these rules apply, follow every rule below. Do not skip linting, documentation, or readability comments for “small” changes in a project that uses this style.
+
+## Match the repository
+
+When the project already has a consistent style, follow that style. These hard rules are for a new project, or for when the user asks to apply the Python skill.
+
+Do not restyle an existing module to satisfy this skill. Do not convert procedural modules into classes, add a comment above every existing function, move tests out of `tests/` into a root `test.py`, relabel imports, or change how that code handles errors, unless the user asks for that restyle.
+
+Eve Tools is one repository that already has its own style: procedural modules under `server/`, tests in `tests/test_*.py`, and FastAPI, httpx, and psycopg already in use. A function that catches a database error and returns an empty result is doing that on purpose. Load `eve-tools.md` for that project instead of forcing this skill onto it.
 
 ## Hard rules
 
@@ -310,6 +318,7 @@ Note: private methods (`_collect`, `_report`) sit above public methods (`run`). 
 
 ## Checklist (before declaring done)
 
+- [ ] Confirmed these rules apply (new project, or the user asked to apply the Python skill). An existing repo keeps its own style.
 - [ ] No unnecessary third-party imports; new deps justified
 - [ ] Imports grouped and labeled: standard library / third party / local scripts
 - [ ] No single-letter / cryptic import aliases

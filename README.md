@@ -33,7 +33,8 @@ You have access to a local repository of skills at `{{SKILLS_REPO_PATH}}`.
 ```
   
 ## Available Skills
-- `python`: For writing, refactoring, and reviewing Python code.
+- `python`: For writing, refactoring, and reviewing Python code. Follows an existing repo's style.
 - `github`: For managing GitHub repositories, branches, and pull requests.
-- `podman`: For managing Podman containers and images.
+- `podman`: For Podman, compose, images, and database volumes.
+- `eve-tools`: For the Eve Tools app: checkout, schema, ESI limits, Discord, and docs.
 - `setup_skills`: For managing and loading other skills in this repository.
